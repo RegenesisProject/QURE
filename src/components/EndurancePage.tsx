@@ -20,74 +20,74 @@ interface EndurancePageProps {
 const ENDURANCE_INGREDIENTS = [
   {
     name: 'Magnesium',
-    image: '/assets/store/endurance/ing_01_magnesium_hd.jpg',
+    image: '/assets/store/endurance/ing_01_magnesium_hd.webp',
     benefit: 'Supports muscle contraction and cramp defense'
   },
   {
     name: 'L-Glutathione',
-    image: '/assets/store/endurance/ing_02_l_glutathione_hd.jpg',
+    image: '/assets/store/endurance/ing_02_l_glutathione_hd.webp',
     benefit: 'Counters exercise-induced oxidative stress'
   },
   {
     name: 'Calcium',
-    image: '/assets/store/endurance/ing_03_calcium_hd.jpg',
+    image: '/assets/store/endurance/ing_03_calcium_hd.webp',
     benefit: 'Essential neuromuscular signaling mineral'
   },
   {
     name: 'Vitamin B6',
-    image: '/assets/store/endurance/ing_04_vitamin_b6_hd.jpg',
+    image: '/assets/store/endurance/ing_04_vitamin_b6_hd.webp',
     benefit: 'Converts nutrition into natural athletic energy'
   },
   {
     name: 'Zinc',
-    image: '/assets/store/endurance/ing_05_zinc_hd.jpg',
+    image: '/assets/store/endurance/ing_05_zinc_hd.webp',
     benefit: 'Cellular repair and immune resilience'
   },
   {
     name: 'D-Ribose',
-    image: '/assets/store/endurance/ing_06_d_ribose_hd.jpg',
+    image: '/assets/store/endurance/ing_06_d_ribose_hd.webp',
     benefit: 'Direct building block for rapid cellular ATP recovery'
   },
   {
     name: 'Selenium',
-    image: '/assets/store/endurance/ing_07_selenium_hd.jpg',
+    image: '/assets/store/endurance/ing_07_selenium_hd.webp',
     benefit: 'Trace antioxidant protection for active muscles'
   },
   {
     name: 'Sodium',
-    image: '/assets/store/endurance/ing_08_sodium_hd.jpg',
+    image: '/assets/store/endurance/ing_08_sodium_hd.webp',
     benefit: 'Replenishes key electrolytes lost in heavy sweat'
   }
 ];
 
 const CAROUSEL_SLIDES = [
   {
-    src: '/assets/store/carousel/71CTOfkSmHL._AC_CR0_0_0_0_SX410_SY308__eb9210b1_hd.jpg',
+    src: '/assets/store/carousel/71CTOfkSmHL._AC_CR0_0_0_0_SX410_SY308__eb9210b1_hd.webp',
     alt: 'QURE Power Endurance Athletic Performance Support Watermelon Kiwi Box and Single Stick Pack',
     contain: true
   },
   {
-    src: '/assets/store/carousel/41igOl8WFKL._AC_CR0_0_0_0_SX410_SY308__b93d0f9a_hd.jpg',
+    src: '/assets/store/carousel/41igOl8WFKL._AC_CR0_0_0_0_SX410_SY308__b93d0f9a_hd.webp',
     alt: 'QURE Power Endurance Watermelon Kiwi Stick Pack with Key Ingredients: Vitamin B6, L-Glutathione, Magnesium, Ribose, and Potassium',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61e8_xMW_HL._AC_CR0_0_0_0_SX410_SY308__ebbd2076_hd.jpg',
+    src: '/assets/store/carousel/61e8_xMW_HL._AC_CR0_0_0_0_SX410_SY308__ebbd2076_hd.webp',
     alt: 'QURE Power Endurance Benefits: Go Beyond Your Limits',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61W88OWUr_L._AC_CR0_0_0_0_SX410_SY308__3a57a457_hd.jpg',
+    src: '/assets/store/carousel/61W88OWUr_L._AC_CR0_0_0_0_SX410_SY308__3a57a457_hd.webp',
     alt: 'Power Up Your Endurance: Pouring QURE Endurance Mix into Water with Watermelon and Kiwi',
     contain: true
   },
   {
-    src: '/assets/store/carousel/411aoEks5IL._AC_CR0_0_0_0_SX410_SY308__db72081e_hd.jpg',
+    src: '/assets/store/carousel/411aoEks5IL._AC_CR0_0_0_0_SX410_SY308__db72081e_hd.webp',
     alt: 'Power Up Your Endurance Performance Icons and Dietary Certifications',
     contain: true
   },
   {
-    src: '/assets/store/carousel/6136C9wtA5L._AC_CR0_0_0_0_SX410_SY308__61a45472_hd.jpg',
+    src: '/assets/store/carousel/6136C9wtA5L._AC_CR0_0_0_0_SX410_SY308__61a45472_hd.webp',
     alt: 'QURE Endurance Supplement Facts: D-Ribose, L-Glutathione, Electrolytes & Vitamin B6',
     contain: true
   }
@@ -206,7 +206,7 @@ export const EndurancePage: React.FC<EndurancePageProps> = ({
             {/* Right Visual Artwork: Pouring stick + glass + Endurance box + watermelon & kiwi */}
             <div className="md:col-span-6 flex items-end justify-center md:justify-end h-full">
               <img
-                src="/assets/aistudio/Endurance_add65eee.png"
+                src="/assets/aistudio/Endurance_add65eee.webp"
                 alt="QURE Power Endurance stick pack pouring into clear glass beside Watermelon Kiwi box"
                 referrerPolicy="no-referrer"
                 className="w-full max-w-[490px] h-auto max-h-[250px] sm:max-h-[315px] object-contain object-bottom block select-none"
@@ -249,7 +249,7 @@ export const EndurancePage: React.FC<EndurancePageProps> = ({
             {/* Center Column: Angled QURE POWER ENDURANCE Box */}
             <div className="md:col-span-4 flex items-center justify-center">
               <img
-                src="/assets/store/endurance/center_box_angled_hd.png"
+                src="/assets/store/endurance/center_box_angled_hd.webp"
                 alt="QURE Power Endurance Athletic Performance Support 15 Powder Sticks Box"
                 referrerPolicy="no-referrer"
                 className="w-auto max-w-full h-auto max-h-[240px] sm:max-h-[296px] py-3 object-contain block select-none transition-transform duration-500 hover:scale-103"
@@ -281,7 +281,7 @@ export const EndurancePage: React.FC<EndurancePageProps> = ({
         >
           {/* Left watermelon & kiwi edge artwork */}
           <img
-            src="/assets/store/endurance/ing_left_botanicals_hd.png"
+            src="/assets/store/endurance/ing_left_botanicals_hd.webp"
             alt=""
             aria-hidden="true"
             referrerPolicy="no-referrer"
@@ -290,7 +290,7 @@ export const EndurancePage: React.FC<EndurancePageProps> = ({
 
           {/* Right kiwi & tilted Endurance stick pack artwork */}
           <img
-            src="/assets/store/endurance/ing_right_stick_hd.png"
+            src="/assets/store/endurance/ing_right_stick_hd.webp"
             alt="QURE Power Endurance Watermelon Kiwi stick pack"
             referrerPolicy="no-referrer"
             className="hidden lg:block absolute right-0 top-0 h-full w-auto object-cover pointer-events-none select-none"

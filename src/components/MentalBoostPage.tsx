@@ -20,54 +20,54 @@ interface MentalBoostPageProps {
 const MENTAL_BOOST_INGREDIENTS = [
   {
     name: 'Organic Guayusa',
-    image: '/assets/store/mental_boost/ing_01_guayusa_hd.jpg',
+    image: '/assets/store/mental_boost/ing_01_guayusa_hd.webp',
     benefit: 'Smooth rainforest botanical lift without crash'
   },
   {
     name: "Organic Lion's Mane Mushroom",
-    image: '/assets/store/mental_boost/ing_02_lions_mane_hd.jpg',
+    image: '/assets/store/mental_boost/ing_02_lions_mane_hd.webp',
     benefit: 'Supports neural clarity, focus, and memory recall'
   },
   {
     name: 'L-Theanine',
-    image: '/assets/store/mental_boost/ing_03_l_theanine_hd.jpg',
+    image: '/assets/store/mental_boost/ing_03_l_theanine_hd.webp',
     benefit: 'Promotes calm alpha-wave concentration'
   },
   {
     name: 'Caffeine',
-    image: '/assets/store/mental_boost/ing_04_caffeine_hd.jpg',
+    image: '/assets/store/mental_boost/ing_04_caffeine_hd.webp',
     benefit: 'Balanced natural plant energy with reduced jitters'
   }
 ];
 
 const CAROUSEL_SLIDES = [
   {
-    src: '/assets/store/carousel/71I02xKTYmL._AC_CR0_0_0_0_SX410_SY308__ec12759b_hd.jpg',
+    src: '/assets/store/carousel/71I02xKTYmL._AC_CR0_0_0_0_SX410_SY308__ec12759b_hd.webp',
     alt: 'QURE Power Mental Boost Mood & Brain Support Fruit Punch Box and Single Stick Pack',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61nBFS2V9eL._AC_CR0_0_0_0_SX410_SY308__f39710d1_hd.jpg',
+    src: '/assets/store/carousel/61nBFS2V9eL._AC_CR0_0_0_0_SX410_SY308__f39710d1_hd.webp',
     alt: "What's Inside Mental Boost: Organic Guayusa, Lion's Mane Mushroom, and L-Theanine",
     contain: true
   },
   {
-    src: '/assets/aistudio/APRIL_4_copy_d65ad690.jpg',
+    src: '/assets/aistudio/APRIL_4_copy_d65ad690.webp',
     alt: 'QURE Power Mental Boost for Daytime Focus and Clarity',
     contain: true
   },
   {
-    src: '/assets/aistudio/JAN_26_copy_e035bfdc.jpg',
+    src: '/assets/aistudio/JAN_26_copy_e035bfdc.webp',
     alt: "QURE Power Mental Boost Stick Pack with Organic Lion's Mane Mushroom",
     contain: true
   },
   {
-    src: '/assets/aistudio/august_15_copy_965eafb2.jpg',
+    src: '/assets/aistudio/august_15_copy_965eafb2.webp',
     alt: 'QURE Power Mental Boost Outdoor Coastal Lifestyle',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61DhkwE46ZL._AC_CR0_0_0_0_SX410_SY308__f8adf975_hd.jpg',
+    src: '/assets/store/carousel/61DhkwE46ZL._AC_CR0_0_0_0_SX410_SY308__f8adf975_hd.webp',
     alt: 'QURE Power Mental Boost Supplement Facts: Organic Guayusa, L-Theanine, Lion\'s Mane & Caffeine',
     contain: true
   }
@@ -183,7 +183,7 @@ export const MentalBoostPage: React.FC<MentalBoostPageProps> = ({
             {/* Right Visual Artwork: Pouring stick + glass + Mental Boost box + pineapple, apple, cherries & orange */}
             <div className="md:col-span-6 flex items-end justify-center md:justify-end h-full">
               <img
-                src="/assets/store/mental_boost/hero_pour_right_hd.png"
+                src="/assets/store/mental_boost/hero_pour_right_hd.webp"
                 alt="QURE Power Mental Boost stick pack pouring into clear glass beside Fruit Punch box"
                 referrerPolicy="no-referrer"
                 className="w-full max-w-[490px] h-auto max-h-[250px] sm:max-h-[315px] object-contain object-bottom block select-none"
@@ -226,7 +226,7 @@ export const MentalBoostPage: React.FC<MentalBoostPageProps> = ({
             {/* Center Column: Tilted QURE POWER MENTAL BOOST Box */}
             <div className="md:col-span-4 flex items-center justify-center">
               <img
-                src="/assets/store/mental_boost/center_box_transparent_hd.png"
+                src="/assets/store/mental_boost/center_box_transparent_hd.webp"
                 alt="QURE Power Mental Boost Mood & Brain Support 15 Powder Sticks Box"
                 referrerPolicy="no-referrer"
                 className="w-auto max-w-full h-auto max-h-[240px] sm:max-h-[296px] py-3 object-contain block select-none transition-transform duration-500 hover:scale-103"
@@ -258,7 +258,7 @@ export const MentalBoostPage: React.FC<MentalBoostPageProps> = ({
         >
           {/* Left orange & pineapple botanical edge artwork */}
           <img
-            src="/assets/store/mental_boost/ing_left_botanicals_hd.png"
+            src="/assets/store/mental_boost/ing_left_botanicals_hd.webp"
             alt=""
             aria-hidden="true"
             referrerPolicy="no-referrer"
@@ -267,7 +267,7 @@ export const MentalBoostPage: React.FC<MentalBoostPageProps> = ({
 
           {/* Right green apple & tilted Mental Boost stick pack artwork */}
           <img
-            src="/assets/store/mental_boost/ing_right_stick_hd.png"
+            src="/assets/store/mental_boost/ing_right_stick_hd.webp"
             alt="QURE Power Mental Boost Fruit Punch stick pack"
             referrerPolicy="no-referrer"
             className="hidden lg:block absolute right-0 top-0 h-full w-auto object-cover pointer-events-none select-none"

@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({
           className="w-full bg-[#a2cbc6] overflow-hidden cursor-pointer"
         >
           <img
-            src="/assets/store/banner_sticks_hd.jpg"
+            src="/assets/store/banner_sticks_hd.webp"
             alt="QURE Power Functional Nutrition Drink Mix Collection"
             referrerPolicy="no-referrer"
             className="w-full h-auto block select-none"
@@ -99,7 +99,7 @@ export const Header: React.FC<HeaderProps> = ({
               className="h-[68px] sm:h-[98px] md:h-[110px] aspect-[620/266] overflow-hidden flex items-center justify-center select-none group cursor-pointer"
             >
               <img
-                src="/assets/aistudio/640_x_640_logo_2_babf44bc.png"
+                src="/assets/aistudio/640_x_640_logo_2_babf44bc.webp"
                 alt="QURE Wellness"
                 referrerPolicy="no-referrer"
                 className="w-[103.23%] h-auto max-w-none pointer-events-none drop-shadow-md transition-transform duration-300 group-hover:scale-[1.02]"

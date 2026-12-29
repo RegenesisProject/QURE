@@ -20,79 +20,79 @@ interface SkinGlowPageProps {
 const INGREDIENTS_GRID = [
   {
     name: 'Hyaluronic Acid',
-    image: '/assets/store/skin_glow/ing_01_hyaluronic_acid_hd.jpg',
+    image: '/assets/store/skin_glow/ing_01_hyaluronic_acid_hd.webp',
     benefit: 'Deep cellular hydration & plumpness'
   },
   {
     name: 'L-Glutathione',
-    image: '/assets/store/skin_glow/ing_02_l_glutathione_hd.jpg',
+    image: '/assets/store/skin_glow/ing_02_l_glutathione_hd.webp',
     benefit: 'Master antioxidant skin brightness'
   },
   {
     name: 'Aloe Vera',
-    image: '/assets/store/skin_glow/ing_03_aloe_vera_hd.jpg',
+    image: '/assets/store/skin_glow/ing_03_aloe_vera_hd.webp',
     benefit: 'Soothing botanical moisture barrier'
   },
   {
     name: 'Bovine Collagen',
-    image: '/assets/store/skin_glow/ing_04_bovine_collagen_hd.jpg',
+    image: '/assets/store/skin_glow/ing_04_bovine_collagen_hd.webp',
     benefit: 'Supports skin firmness & elasticity'
   },
   {
     name: 'Selenium',
-    image: '/assets/store/skin_glow/ing_05_selenium_hd.jpg',
+    image: '/assets/store/skin_glow/ing_05_selenium_hd.webp',
     benefit: 'Trace mineral cellular protection'
   },
   {
     name: 'Vitamin E',
-    image: '/assets/store/skin_glow/ing_06_vitamin_e_hd.jpg',
+    image: '/assets/store/skin_glow/ing_06_vitamin_e_hd.webp',
     benefit: 'Lipid antioxidant defense'
   },
   {
     name: 'Vitamin D3',
-    image: '/assets/store/skin_glow/ing_07_vitamin_d3_hd.jpg',
+    image: '/assets/store/skin_glow/ing_07_vitamin_d3_hd.webp',
     benefit: 'Healthy skin cell renewal'
   },
   {
     name: 'Vitamin A',
-    image: '/assets/store/skin_glow/ing_08_vitamin_a_hd.jpg',
+    image: '/assets/store/skin_glow/ing_08_vitamin_a_hd.webp',
     benefit: 'Smooth skin tone & turnover'
   },
   {
     name: 'Vitamin C',
-    image: '/assets/store/skin_glow/ing_09_vitamin_c_hd.jpg',
+    image: '/assets/store/skin_glow/ing_09_vitamin_c_hd.webp',
     benefit: 'Natural collagen synthesis cofactor'
   },
   {
     name: 'Zinc',
-    image: '/assets/store/skin_glow/ing_10_zinc_hd.jpg',
+    image: '/assets/store/skin_glow/ing_10_zinc_hd.webp',
     benefit: 'Clarifying dermal balance'
   }
 ];
 
 const CAROUSEL_SLIDES = [
   {
-    src: '/assets/store/carousel/71ZU-TLIsAL._AC_CR0_0_0_0_SX615_SY462__ef5d9121_hd.jpg',
+    src: '/assets/store/carousel/71ZU-TLIsAL._AC_CR0_0_0_0_SX615_SY462__ef5d9121_hd.webp',
     alt: 'QURE Power Skin Glow Cucumber Mint 15-Stick Box and Single Stick Pack',
     contain: true
   },
   {
-    src: '/assets/store/carousel/71gysyJUpQL._AC_CR0_0_0_0_SX615_SY462__8fd6ccb6_hd.jpg',
+    src: '/assets/store/carousel/71gysyJUpQL._AC_CR0_0_0_0_SX615_SY462__8fd6ccb6_hd.webp',
     alt: 'Qure Skin Glow 15 Cucumber Mint Stick Packs',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61vwFHu4JrL._AC_CR0_0_0_0_SX615_SY462__1fe0cd0b_hd.jpg',
+    src: '/assets/store/carousel/61vwFHu4JrL._AC_CR0_0_0_0_SX615_SY462__1fe0cd0b_hd.webp',
     alt: 'QURE Power Skin Glow Pouring Mix with Key Ingredients: Vitamin A, C, D3, E, Bovine Collagen, Hyaluronic Acid, L-Glutathione, and Aloe Vera',
     contain: true
   },
   {
-    src: '/assets/aistudio/Artboard_7_9f95743a.jpg',
+    src: '/assets/aistudio/Artboard_7_9f95743a.webp',
     alt: 'QURE Skin Glow Flavor Profile, Key Ingredient, Primary Functional Benefit, and Usage Tip',
     contain: true
   },
   {
-    src: '/assets/aistudio/Gemini_Generated_Image_10ph6x10ph6x10ph_cddc4a0f.jfif',
+    src: '/assets/aistudio/Gemini_Generated_Image_10ph6x10ph6x10ph_cddc4a0f.webp',
     alt: 'QURE Skin Glow Supplement Facts and Dietary Certifications',
     contain: true
   }
@@ -212,7 +212,7 @@ export const SkinGlowPage: React.FC<SkinGlowPageProps> = ({
             {/* Right Visual Artwork: Pouring stick + glass + Glow box + cucumber & mint */}
             <div className="md:col-span-6 flex items-end justify-center md:justify-end h-full">
               <img
-                src="/assets/store/skin_glow/hero_pour_right_hd.png"
+                src="/assets/store/skin_glow/hero_pour_right_hd.webp"
                 alt="QURE Power Skin Glow stick pack pouring into clear glass beside Cucumber Mint box"
                 referrerPolicy="no-referrer"
                 className="w-full max-w-[490px] h-auto max-h-[250px] sm:max-h-[315px] object-contain object-bottom block select-none"
@@ -255,7 +255,7 @@ export const SkinGlowPage: React.FC<SkinGlowPageProps> = ({
             {/* Center Column: Angled QURE POWER GLOW Box */}
             <div className="md:col-span-4 flex items-center justify-center">
               <img
-                src="/assets/store/skin_glow/center_box_angled_hd.png"
+                src="/assets/store/skin_glow/center_box_angled_hd.webp"
                 alt="QURE Power Glow Skin Health Support 15 Powder Sticks Box"
                 referrerPolicy="no-referrer"
                 className="w-auto max-w-full h-auto max-h-[240px] sm:max-h-[296px] py-3 object-contain block select-none transition-transform duration-500 hover:scale-103"
@@ -287,7 +287,7 @@ export const SkinGlowPage: React.FC<SkinGlowPageProps> = ({
         >
           {/* Left botanical cucumber & mint edge artwork */}
           <img
-            src="/assets/store/skin_glow/ing_left_botanicals_hd.png"
+            src="/assets/store/skin_glow/ing_left_botanicals_hd.webp"
             alt=""
             aria-hidden="true"
             referrerPolicy="no-referrer"
@@ -296,7 +296,7 @@ export const SkinGlowPage: React.FC<SkinGlowPageProps> = ({
 
           {/* Right botanical tilted Skin Glow stick pack artwork */}
           <img
-            src="/assets/store/skin_glow/ing_right_stick_hd.png"
+            src="/assets/store/skin_glow/ing_right_stick_hd.webp"
             alt="QURE Power Skin Glow Cucumber Mint stick pack"
             referrerPolicy="no-referrer"
             className="hidden lg:block absolute right-0 top-0 h-full w-auto object-cover pointer-events-none select-none"

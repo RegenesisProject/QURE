@@ -46,7 +46,7 @@ export const ShopBySection: React.FC<ShopBySectionProps> = ({ onSelectCategory }
             {/* Right Product Image: Transparent PNG in correct bottom-right position */}
             <div className="w-[44%] h-full flex items-end justify-end relative">
               <img
-                src="/assets/aistudio/water_ebf34b80.png"
+                src="/assets/aistudio/water_ebf34b80.webp"
                 alt="QURE Alkaline Hydration Bottles Lineup"
                 referrerPolicy="no-referrer"
                 className="max-h-36 sm:max-h-48 md:max-h-52 w-auto object-contain object-bottom drop-shadow-2xl group-hover:scale-108 transition-transform duration-500 select-none"
@@ -79,7 +79,7 @@ export const ShopBySection: React.FC<ShopBySectionProps> = ({ onSelectCategory }
             {/* Right Product Image: Transparent PNG in correct bottom-right position */}
             <div className="w-[44%] h-full flex items-end justify-end relative">
               <img
-                src="/assets/aistudio/power_1b824b6f.png"
+                src="/assets/aistudio/power_1b824b6f.webp"
                 alt="QURE Functional Nutrition Powders & Fruit Stack"
                 referrerPolicy="no-referrer"
                 className="max-h-36 sm:max-h-48 md:max-h-52 w-auto object-contain object-bottom drop-shadow-2xl group-hover:scale-108 transition-transform duration-500 select-none"

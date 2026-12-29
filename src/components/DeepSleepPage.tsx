@@ -20,22 +20,22 @@ interface DeepSleepPageProps {
 const INGREDIENTS_TOP_ROW = [
   {
     name: 'L-Theanine',
-    image: '/assets/store/deep_sleep/ing_01_l_theanine_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_01_l_theanine_hd.webp',
     benefit: 'Calms mental chatter for peaceful evening unwind'
   },
   {
     name: 'Magnesium',
-    image: '/assets/store/deep_sleep/ing_02_magnesium_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_02_magnesium_hd.webp',
     benefit: 'Gentle Magnesium Glycinate relaxes muscles & nerves'
   },
   {
     name: 'Lavender',
-    image: '/assets/store/deep_sleep/ing_03_lavender_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_03_lavender_hd.webp',
     benefit: 'Soothing floral botanical tranquility'
   },
   {
     name: '5-htp',
-    image: '/assets/store/deep_sleep/ing_04_5htp_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_04_5htp_hd.webp',
     benefit: 'Natural serotonin precursor supporting restorative cycles'
   }
 ];
@@ -43,49 +43,49 @@ const INGREDIENTS_TOP_ROW = [
 const INGREDIENTS_BOTTOM_ROW = [
   {
     name: 'Elder berry',
-    image: '/assets/store/deep_sleep/ing_05_elderberry_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_05_elderberry_hd.webp',
     benefit: 'Rich dark berry antioxidants & immune support'
   },
   {
     name: 'Melatonin',
-    image: '/assets/store/deep_sleep/ing_06_melatonin_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_06_melatonin_hd.webp',
     benefit: '5mg clinical-grade circadian sleep onset cue'
   },
   {
     name: 'Goji Berry',
-    image: '/assets/store/deep_sleep/ing_07_goji_berry_hd.jpg',
+    image: '/assets/store/deep_sleep/ing_07_goji_berry_hd.webp',
     benefit: 'Organic adaptogenic superberry nourishment'
   }
 ];
 
 const CAROUSEL_SLIDES = [
   {
-    src: '/assets/store/carousel/71ktpMGmZcL._AC_CR0_0_0_0_SX480_SY360__72b6ede8_hd.jpg',
+    src: '/assets/store/carousel/71ktpMGmZcL._AC_CR0_0_0_0_SX480_SY360__72b6ede8_hd.webp',
     alt: 'QURE Power Deep Sleep Calm Mind Support Lavender Berry Box and Single Stick Pack',
     contain: true
   },
   {
-    src: '/assets/store/carousel/71fQRa2845L._AC_CR0_0_0_0_SX480_SY360__6112d57b_hd.jpg',
+    src: '/assets/store/carousel/71fQRa2845L._AC_CR0_0_0_0_SX480_SY360__6112d57b_hd.webp',
     alt: 'QURE Power Deep Sleep 15 Lavender Berry Stick Packs',
     contain: true
   },
   {
-    src: '/assets/store/carousel/51wgPD7QzGL._AC_CR0_0_0_0_SX480_SY360__198caaf6_hd.jpg',
+    src: '/assets/store/carousel/51wgPD7QzGL._AC_CR0_0_0_0_SX480_SY360__198caaf6_hd.webp',
     alt: 'QURE Power Deep Sleep Benefits: Say Goodbye to Sleepless Nights',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61nCI12wxFL._AC_CR0_0_0_0_SX480_SY360__c768fad4_hd.jpg',
+    src: '/assets/store/carousel/61nCI12wxFL._AC_CR0_0_0_0_SX480_SY360__c768fad4_hd.webp',
     alt: 'Benefits of QURE Power Deep Sleep: Non-Drowsy, Counterbalance Acidity, 7+ Hours Sleep, 30 Minutes Onset',
     contain: true
   },
   {
-    src: '/assets/store/carousel/61NqAVduvTL._AC_CR0_0_0_0_SX480_SY360__058f1e87_hd.jpg',
+    src: '/assets/store/carousel/61NqAVduvTL._AC_CR0_0_0_0_SX480_SY360__058f1e87_hd.webp',
     alt: 'Pouring QURE Deep Sleep Mix with Magnesium, 5-HTP, L-Theanine, Melatonin, and Elder Berry',
     contain: true
   },
   {
-    src: '/assets/store/carousel/6111eA5V4mL._AC_CR0_0_0_0_SX480_SY360__0cc5e382_hd.jpg',
+    src: '/assets/store/carousel/6111eA5V4mL._AC_CR0_0_0_0_SX480_SY360__0cc5e382_hd.webp',
     alt: 'QURE Deep Sleep Bedside Nighttime Hydration Ritual',
     contain: true
   }
@@ -200,7 +200,7 @@ export const DeepSleepPage: React.FC<DeepSleepPageProps> = ({
             {/* Right Visual Artwork: Pouring stick + glass + Deep Sleep box + lavender & blueberries */}
             <div className="md:col-span-6 flex items-end justify-center md:justify-end h-full">
               <img
-                src="/assets/aistudio/sleep_b3e6fffd.png"
+                src="/assets/aistudio/sleep_b3e6fffd.webp"
                 alt="QURE Power Deep Sleep stick pack pouring into clear glass beside Lavender Berry box"
                 referrerPolicy="no-referrer"
                 className="w-full max-w-[490px] h-auto max-h-[250px] sm:max-h-[315px] object-contain object-bottom block select-none"
@@ -243,7 +243,7 @@ export const DeepSleepPage: React.FC<DeepSleepPageProps> = ({
             {/* Center Column: Angled QURE POWER DEEP SLEEP Box */}
             <div className="md:col-span-4 flex items-center justify-center">
               <img
-                src="/assets/store/deep_sleep/center_box_angled_hd.png"
+                src="/assets/store/deep_sleep/center_box_angled_hd.webp"
                 alt="QURE Power Deep Sleep Calm Mind Support 15 Powder Sticks Box"
                 referrerPolicy="no-referrer"
                 className="w-auto max-w-full h-auto max-h-[240px] sm:max-h-[296px] py-3 object-contain block select-none transition-transform duration-500 hover:scale-103"
@@ -275,7 +275,7 @@ export const DeepSleepPage: React.FC<DeepSleepPageProps> = ({
         >
           {/* Left botanical lavender & blueberries edge artwork */}
           <img
-            src="/assets/store/deep_sleep/ing_left_botanicals_hd.png"
+            src="/assets/store/deep_sleep/ing_left_botanicals_hd.webp"
             alt=""
             aria-hidden="true"
             referrerPolicy="no-referrer"
@@ -284,7 +284,7 @@ export const DeepSleepPage: React.FC<DeepSleepPageProps> = ({
 
           {/* Right botanical tilted Deep Sleep stick pack artwork */}
           <img
-            src="/assets/store/deep_sleep/ing_right_stick_hd.png"
+            src="/assets/store/deep_sleep/ing_right_stick_hd.webp"
             alt="QURE Power Deep Sleep Lavender Berry stick pack"
             referrerPolicy="no-referrer"
             className="hidden lg:block absolute right-0 top-0 h-full w-auto object-cover pointer-events-none select-none"

@@ -133,7 +133,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
       <section className="relative overflow-hidden bg-[#0853a4] text-white md:min-h-[430px] lg:min-h-[470px] flex items-center">
         {/* Background Left Blurred Sky-to-Forest Photograph */}
         <img
-          src="/assets/store/hydration/hero_left_bg_refA_hd.jpg"
+          src="/assets/store/hydration/hero_left_bg_refA_hd.webp"
           alt=""
           referrerPolicy="no-referrer"
           className="absolute inset-0 w-full h-full object-cover object-left pointer-events-none select-none"
@@ -145,7 +145,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           className="hidden md:block absolute right-0 top-0 bottom-0 h-full pointer-events-none select-none overflow-hidden"
         >
           <img
-            src="/assets/store/hydration/hero_bottle_splash_refA_hd.png"
+            src="/assets/store/hydration/hero_bottle_splash_refA_hd.webp"
             alt=""
             referrerPolicy="no-referrer"
             className="h-full w-auto max-w-none object-contain object-right"
@@ -204,7 +204,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           {/* Mobile / Small Screen Hero Bottle Splash Image */}
           <div className="md:hidden mt-5 -mx-5 sm:-mx-8 overflow-hidden">
             <img
-              src="/assets/store/hydration/hero_bottle_splash_refA_hd.png"
+              src="/assets/store/hydration/hero_bottle_splash_refA_hd.webp"
               alt="QURE 10 pH Ionized Alkaline Water Bottle with Splash"
               referrerPolicy="no-referrer"
               className="w-full h-auto max-h-[300px] object-cover object-right block select-none"
@@ -222,7 +222,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           {/* Left Lifestyle Photograph matching Reference A */}
           <div className="md:col-span-6 lg:col-span-6 relative overflow-hidden h-[230px] sm:h-[290px] md:h-auto">
             <img
-              src="/assets/store/hydration/diff_woman_refA_hd.jpg"
+              src="/assets/store/hydration/diff_woman_refA_hd.webp"
               alt="Woman drinking QURE 10 pH Alkaline Water outdoors"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-left md:object-right block select-none"
@@ -298,7 +298,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           {/* Left-to-center: White feather -> sun -> exact uncropped bottles on mossy rocks -> waterfall */}
           <div className="relative h-full shrink-0">
             <img
-              src="/assets/store/hydration/waterfall_bottles_refA_hd.png"
+              src="/assets/store/hydration/waterfall_bottles_refA_hd.webp"
               alt="QURE Water 1.5 L and 1 L bottles standing on mossy rocks before a waterfall"
               referrerPolicy="no-referrer"
               className="h-full w-auto max-w-none block pointer-events-none"
@@ -336,7 +336,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           {/* Right extension: Seamless mirrored waterfall cascading behind the 3 white icons */}
           <div aria-hidden="true" className="relative h-full flex-1 overflow-hidden pointer-events-none">
             <img
-              src="/assets/store/hydration/waterfall_right_fill_hd.jpg"
+              src="/assets/store/hydration/waterfall_right_fill_hd.webp"
               alt=""
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-left"
@@ -386,7 +386,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
           <div className="lg:col-span-4 flex flex-col items-center justify-end pointer-events-auto">
             <div className="lg:hidden w-full rounded-2xl overflow-hidden shadow-sm mb-3">
               <img
-                src="/assets/store/hydration/waterfall_bottles_refA_hd.png"
+                src="/assets/store/hydration/waterfall_bottles_refA_hd.webp"
                 alt="QURE Water 1.5 L and 1 L bottles standing on mossy rocks before a waterfall"
                 referrerPolicy="no-referrer"
                 className="w-full h-auto object-contain block"
@@ -607,7 +607,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
                 {/* Upright Unstretched 1 L Bottle Centered Inside Card */}
                 <div className="absolute inset-0 flex items-center justify-end pr-12 sm:justify-center sm:pr-0 py-2.5 pointer-events-none">
                   <img
-                    src="/assets/store/hydration/bottle_1l_single_hd.png"
+                    src="/assets/store/hydration/bottle_1l_single_hd.webp"
                     alt="QURE Water 1 L Bottle"
                     referrerPolicy="no-referrer"
                     className="h-[195px] sm:h-[210px] w-auto object-contain drop-shadow-[0_10px_14px_rgba(15,23,42,0.16)] transition-transform duration-300 group-hover:scale-[1.03] select-none"
@@ -667,7 +667,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
                 {/* Upright Unstretched 1.5 L Bottle Centered Inside Card */}
                 <div className="absolute inset-0 flex items-center justify-end pr-12 sm:justify-center sm:pr-0 py-2.5 pointer-events-none">
                   <img
-                    src="/assets/store/hydration/bottle_1_5l_single_hd.png"
+                    src="/assets/store/hydration/bottle_1_5l_single_hd.webp"
                     alt="QURE Water 1.5 L Bottle"
                     referrerPolicy="no-referrer"
                     className="h-[200px] sm:h-[214px] w-auto object-contain drop-shadow-[0_10px_14px_rgba(15,23,42,0.16)] transition-transform duration-300 group-hover:scale-[1.03] select-none"
@@ -718,7 +718,7 @@ export const AlkalineBottlePage: React.FC<AlkalineBottlePageProps> = ({
                 aria-label="QURE Wellness Home"
               >
                 <img
-                  src="/assets/aistudio/640_x_640_logo_2_babf44bc.png"
+                  src="/assets/aistudio/640_x_640_logo_2_babf44bc.webp"
                   alt="QURE Wellness"
                   referrerPolicy="no-referrer"
                   className="h-full w-auto object-contain"

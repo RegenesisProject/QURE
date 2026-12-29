@@ -5,17 +5,12 @@ export const STORE_INFO = {
   officialTagline: 'Smooth pH 10 Alkaline Hydration & Targeted Functional Nutrition',
   storeId: '74DF070D-CF2C-4C2B-9A66-AEE99711F3F1',
   visitId: '8aa8274e-fa28-4721-975b-6ffe651a0ec4',
-  logoUrl: '/assets/aistudio/640_x_640_logo_2_babf44bc.png',
-  topPurpleBanner: '/assets/store/top_purple_banner.jpg',
-  heroAthleteImg: '/assets/aistudio/hero_page_old_design_d404ba88.jpg',
-  cellularHealthCollageImg: '/assets/store/cellular_health_collage.png',
-  nutritionPowdersStackImg: '/assets/store/nutrition_powders_stack.png',
-  wellnessPromiseBannerImg: '/assets/store/wellness_promise_banner.jpg',
-  whoWeAreHexagonsImg: '/assets/store/who_we_are_hexagons.png',
-  testimonialVideoImg: '/assets/store/testimonial_video.jpg',
-  qurationInfographicImg: '/assets/store/quration_infographic.png',
-  shopByHydrationImg: '/assets/store/shop_by_hydration.png',
-  shopByNutritionImg: '/assets/store/shop_by_nutrition.png',
+  logoUrl: '/assets/aistudio/640_x_640_logo_2_babf44bc.webp',
+  heroAthleteImg: '/assets/aistudio/hero_page_old_design_d404ba88.webp',
+  cellularHealthCollageImg: '/assets/store/cellular_health_collage.webp',
+  nutritionPowdersStackImg: '/assets/store/nutrition_powders_stack.webp',
+  whoWeAreHexagonsImg: '/assets/store/who_we_are_hexagons.webp',
+  qurationInfographicImg: '/assets/store/quration_infographic.webp',
   followerCount: 14820,
   averageRating: 4.5,
   totalReviews: 1026,
@@ -40,10 +35,10 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badge: 'Popular',
     badgeType: 'exclusive',
     volumeOrCount: '15 Travel Stick Packs',
-    featuredImage: '/assets/store/prod_skin_glow_hd.png',
+    featuredImage: '/assets/store/prod_skin_glow_hd.webp',
     galleryImages: [
-      '/assets/store/prod_skin_glow_hd.png',
-      '/assets/store/nutrition_powders_stack.png'
+      '/assets/store/prod_skin_glow_hd.webp',
+      '/assets/store/nutrition_powders_stack.webp'
     ],
     variants: [
       { id: 'sg-15pk', name: '15 Stick Packs (Box)', price: 34.99, subscribePrice: 29.74, savingsPercentage: 15, stockStatus: 'Out of Stock' },
@@ -89,10 +84,10 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badge: 'Nighttime Formula',
     badgeType: 'choice',
     volumeOrCount: '15 Travel Stick Packs',
-    featuredImage: '/assets/store/prod_deep_sleep_hd.png',
+    featuredImage: '/assets/store/prod_deep_sleep_hd.webp',
     galleryImages: [
-      '/assets/store/prod_deep_sleep_hd.png',
-      '/assets/store/nutrition_powders_stack.png'
+      '/assets/store/prod_deep_sleep_hd.webp',
+      '/assets/store/nutrition_powders_stack.webp'
     ],
     variants: [
       { id: 'ds-15pk', name: '15 Stick Packs (Box)', price: 34.99, subscribePrice: 29.74, savingsPercentage: 15, stockStatus: 'Out of Stock' },
@@ -139,11 +134,11 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badgeType: 'bestseller',
     volumeOrCount: '12 Bottles (33.8 Fl Oz / 1 Liter each)',
     phLevel: '10.0 pH Stable',
-    featuredImage: '/assets/store/prod_water_1l_hd.png',
+    featuredImage: '/assets/store/prod_water_1l_hd.webp',
     galleryImages: [
-      '/assets/store/prod_water_1l_hd.png',
-      '/assets/store/cellular_health_collage.png',
-      '/assets/aistudio/water_ebf34b80.png'
+      '/assets/store/prod_water_1l_hd.webp',
+      '/assets/store/cellular_health_collage.webp',
+      '/assets/aistudio/water_ebf34b80.webp'
     ],
     variants: [
       { id: '1l-12pk', name: '12-Pack (Case)', price: 36.99, subscribePrice: 31.44, savingsPercentage: 15, stockStatus: 'Out of Stock' },
@@ -191,10 +186,10 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badgeType: 'choice',
     volumeOrCount: '12 Bottles (50.7 Fl Oz / 1.5 Liter each)',
     phLevel: '10.0 pH Stable',
-    featuredImage: '/assets/store/prod_water_1_5l_hd.png',
+    featuredImage: '/assets/store/prod_water_1_5l_hd.webp',
     galleryImages: [
-      '/assets/store/prod_water_1_5l_hd.png',
-      '/assets/store/cellular_health_collage.png'
+      '/assets/store/prod_water_1_5l_hd.webp',
+      '/assets/store/cellular_health_collage.webp'
     ],
     variants: [
       { id: '15l-12pk', name: '12-Pack (Mega Case)', price: 43.99, subscribePrice: 37.39, savingsPercentage: 15, stockStatus: 'Out of Stock' }
@@ -239,10 +234,10 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badge: 'Performance',
     badgeType: 'choice',
     volumeOrCount: '15 Travel Stick Packs',
-    featuredImage: '/assets/store/prod_endurance_hd.png',
+    featuredImage: '/assets/store/prod_endurance_hd.webp',
     galleryImages: [
-      '/assets/store/prod_endurance_hd.png',
-      '/assets/store/nutrition_powders_stack.png'
+      '/assets/store/prod_endurance_hd.webp',
+      '/assets/store/nutrition_powders_stack.webp'
     ],
     variants: [
       { id: 'end-15pk', name: '15 Stick Packs (Box)', price: 34.99, subscribePrice: 29.74, savingsPercentage: 15, stockStatus: 'Out of Stock' },
@@ -288,10 +283,10 @@ export const SCREENSHOT_PRODUCTS: Product[] = [
     badge: 'Cognitive Boost',
     badgeType: 'choice',
     volumeOrCount: '15 Travel Stick Packs',
-    featuredImage: '/assets/store/prod_mental_boost_hd.png',
+    featuredImage: '/assets/store/prod_mental_boost_hd.webp',
     galleryImages: [
-      '/assets/store/prod_mental_boost_hd.png',
-      '/assets/store/nutrition_powders_stack.png'
+      '/assets/store/prod_mental_boost_hd.webp',
+      '/assets/store/nutrition_powders_stack.webp'
     ],
     variants: [
       { id: 'mb-15pk', name: '15 Stick Packs (Box)', price: 34.99, subscribePrice: 29.74, savingsPercentage: 15, stockStatus: 'Out of Stock' },

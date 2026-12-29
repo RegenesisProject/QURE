@@ -2,11 +2,11 @@ import React from 'react';
 
 export const WellnessPromiseSection: React.FC = () => {
   const seals = [
-    { title: 'HOLISTIC QURE', src: '/assets/store/promise_seal_holistic.png' },
-    { title: 'ALKALINE pH QURE', src: '/assets/store/promise_seal_alkaline.png' },
-    { title: 'RESEARCH BASED QURE', src: '/assets/store/promise_seal_research.png' },
-    { title: 'NON-GMO QURE', src: '/assets/store/promise_seal_nongmo.png' },
-    { title: 'NATURAL QURE', src: '/assets/store/promise_seal_natural.png' },
+    { title: 'HOLISTIC QURE', src: '/assets/store/promise_seal_holistic.webp' },
+    { title: 'ALKALINE pH QURE', src: '/assets/store/promise_seal_alkaline.webp' },
+    { title: 'RESEARCH BASED QURE', src: '/assets/store/promise_seal_research.webp' },
+    { title: 'NON-GMO QURE', src: '/assets/store/promise_seal_nongmo.webp' },
+    { title: 'NATURAL QURE', src: '/assets/store/promise_seal_natural.webp' },
   ];
 
   return (
