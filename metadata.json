@@ -1,0 +1,8 @@
+{
+  "name": "Remix QURE Wellness - Amazon Brand Store",
+  "description": "Reimagined mobile-responsive official Amazon Brand Storefront for QURE Wellness, featuring high-pH 10 alkaline hydration water and functional nutrition powders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
